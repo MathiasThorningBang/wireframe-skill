@@ -5,7 +5,7 @@ Turn any live website URL into a grayscale HTML wireframe with a single command.
 ## Install
 
 ```bash
-npx skills add https://github.com/MathaisThorningBang/wireframe-skill --skill wireframe
+npx skills add https://github.com/MathiasThorningBang/wireframe-skill --skill wireframe
 ```
 
 ## Usage
